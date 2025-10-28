@@ -1,0 +1,659 @@
+### Comunidade dos Jogadores
+Uma comunidade inclusiva para entusiastas de jogos.
+
+### Futuro
+Notícias e discussões sobre ciência e tecnologia, como IA, VR, criptomoedas, computação quântica e muito mais.
+
+### Comunidade Musical
+Desde composição e performances até equipamentos, opiniões quentes sobre música e tudo mais entre eles.
+
+### Comunidade Aberta
+Um espaço de discussão geral para a comunidade Forem. Se não tem um lugar em outro lugar, pertence a aqui.
+
+### Vibe Coding Forem
+Discutindo desenvolvimento de software de IA e mostrando o que estamos construindo.
+
+### Cinema e TV Popcorn
+Entusiasmo por filmes e TV, críticas e tudo mais.
+
+### Comunidade DUMB DEV
+Memes e shitposting sobre desenvolvimento de software.
+
+### Comunidade Design
+Design na web, design gráfico e tudo mais entre eles.
+
+### Golfe Forem
+Uma comunidade de golfistas e entusiastas do golfe.
+
+### Segurança Forem
+Seu centro para tudo relacionado à segurança. Desde hacking ético e CTFs até GRC e desenvolvimento de carreira, para iniciantes e profissionais.
+
+### Scale Forem
+Para engenheiros que constroem software em grande escala. Discutimos arquitetura, nativo da nuvem e SRE - as lições difíceis que você não pode apenas buscar no Google.
+
+### Forem Core
+Discutindo o projeto de software livre core forem - recursos, bugs, desempenho, auto-hospedagem.
+
+### Parentalidade
+Um lugar para pais compartilharem as alegrias, desafios e sabedoria que vêm de criar filhos. Estamos aqui por eles e uns pelos outros.
+
+### Crypto Forem
+Uma comunidade colaborativa para tudo sobre Crypto - de Bitcoin ao desenvolvimento de protocolos e DeFi a NFTs e análise de mercado.
+
+### Maker Forem
+Uma comunidade para makers, hobbyistas e profissionais discutirem Arduino, Raspberry Pi, impressão 3D e muito mais.
+
+---
+
+## O que é Inteligência Artificial
+Inteligência Artificial (IA) refere-se à capacidade de um sistema de computador de realizar tarefas que normalmente requerem inteligência humana. Essas tarefas incluem aprendizado, raciocínio, resolução de problemas e compreensão de linguagem.
+
+Os componentes principais da IA são dados, algoritmos e modelos. Os dados fornecem os exemplos ou informações dos quais a IA aprende. Os algoritmos são os métodos passo a passo que processam esses dados para encontrar padrões ou tomar decisões. O modelo é o resultado dos algoritmos treinados. Ele utiliza o que aprendeu com os dados para prever ou agir sobre novas entradas. Esses componentes trabalham juntos para que os sistemas de IA possam melhorar continuamente seu desempenho e tomar decisões inteligentes em situações do mundo real.
+
+---
+
+## O que é um Agente de IA
+Um agente de IA é um sistema que pode perceber seu ambiente, tomar decisões e agir para alcançar objetivos específicos, muitas vezes sem ajuda humana contínua. Os componentes principais de um agente de IA incluem o módulo de percepção, o módulo de tomada de decisão e o módulo de ação.
+
+O módulo de percepção coleta informações do ambiente usando sensores ou entradas de dados e dá sentido a elas. O módulo de tomada de decisão usa algoritmos ou modelos para selecionar a melhor ação com base em objetivos, regras ou experiências passadas. Finalmente, o módulo de ação executa essas decisões, e o agente repete continuamente esse ciclo para aprender e melhorar ao longo do tempo.
+
+---
+
+## O que é Automação na Web
+A automação na web utiliza software ou scripts para realizar automaticamente tarefas em sites. Isso inclui preencher formulários, clicar em botões, extrair dados ou testar aplicativos da web sem a necessidade de esforço manual.
+
+Os componentes principais da automação na web são o driver da web ou ferramenta de automação, como Selenium, os scripts ou código de teste, e a interface do navegador. Os scripts instruem a ferramenta de automação sobre quais ações tomar. A ferramenta de automação, então, controla o navegador para executar essas ações, enquanto a interface do navegador mostra e responde como um usuário humano faria. 
+
+Esses componentes permitem que os desenvolvedores testem, monitorem ou interajam com sites de forma eficaz e confiável.
+
+---
+
+## Automação na Web vs API
+A integração da API (Interface de Programação de Aplicativos) permite que um agente de IA interaja diretamente com o backend de um sistema externo por meio de solicitações estruturadas. A integração da API é rápida, eficiente e confiável. No entanto, uma API deve existir para todas as integrações de sistemas externos. Além disso, o acesso à API deve ser concedido para o Agente de IA.
+
+A automação na web depende da funcionalidade do usuário baseada em UI, então configurar a interface da API não é necessário. No entanto, há algumas desvantagens na automação na web, como ocasional falta de confiabilidade, lentidão e sites desativando a automação, etc.
+
+---
+
+## Automação na Web vs Automação de Aplicativo Nativo
+A automação na web e a automação de aplicativo nativo envolvem o uso de software para testar ou interagir automaticamente com aplicativos, mas visam plataformas diferentes e usam ferramentas diferentes.
+
+A automação na web se concentra em automatizar ações em navegadores da web, como Chrome ou Edge. Usa ferramentas como Selenium ou Playwright. Esse método interage com elementos da web, incluindo HTML, CSS e JavaScript, através de um driver da web. Funciona em vários navegadores e sistemas operacionais.
+
+A automação de aplicativo nativo, em contraste, visa aplicativos móveis ou de desktop projetados especificamente para plataformas como Android, iOS ou Windows. Utiliza ferramentas como Appium, Espresso ou XCUITest, que se comunicam diretamente com os componentes de UI nativos do aplicativo, em vez de passar por um navegador.
+
+A automação na web depende do DOM (Modelo de Objeto do Documento) do Navegador da Web, enquanto a automação de aplicativos nativos depende dos elementos de UI definidos pelo sistema operacional. 
+
+Em resumo, a automação na web testa sites, enquanto a automação de aplicativos nativos testa aplicativos autônomos. Ambos garantem que o software funcione corretamente em seus respectivos ambientes.
+
+---
+
+## Como a Automação na Web pode ser um bloco de construção para Agentes de IA
+A automação na web pode ser um dos recursos mais poderosos dos sistemas de IA, pois basicamente permite que eles realizem ações na web e interajam com ela de maneira similar a um usuário humano.
+
+Por meio da automação na web, um agente de IA pode simplesmente navegar pelos sites, coletar dados, preencher os formulários ou iniciar um determinado processo - assim dando-lhe a capacidade de acessar informações atualizadas e executar tarefas online sem intervenção humana.
+
+A camada de automação é a que realmente realiza os cliques, digitações ou extrações, enquanto a camada de IA fornece a inteligência - decidindo o que fazer, por que, quando, com base em objetivos ou padrões aprendidos.
+
+Como exemplo, um agente de IA pode empregar compreensão de linguagem natural para ter uma noção de um pedido (“reservar um voo para Austin”) e depois, por meio da automação na web, acessar os respectivos sites de viagem, comparar os preços e realizar a reserva.
+
+No final, a combinação da tomada de decisão impulsionada por IA e da execução de automação na web dá aos agentes o poder de se moverem sem problemas entre pensamento e ação, implementando as percepções inteligentes no mundo.
+
+---
+
+## Escolhas Tecnológicas para Automação na Web
+As opções tecnológicas para automação na web dependem principalmente das tarefas a serem executadas, das plataformas a serem alvo e do grau de inteligência ou escalabilidade desejada.
+
+As principais classes de tecnologias são as linguagens de programação, ferramentas de suporte e estruturas de automação.
+
+**Estruturas de Automação** – Ferramentas desse tipo, como Selenium, Playwright, Cypress e Puppeteer, são as mais citadas.  
+O Selenium é compatível com diferentes navegadores e várias linguagens (Java, Python, C#) também.  
+Playwright e Puppeteer são alternativas mais recentes e um pouco mais rápidas, onde o teste paralelo e a navegação headless são automaticamente suportados.  
+Cypress é a melhor escolha para desenvolvedores front-end que utilizam estruturas modernas de JavaScript.
+
+**Linguagens de Programação** – As escolhas habituais são Python, Java, JavaScript e C#, e a escolha depende da proficiência da equipe de desenvolvimento e dos requisitos de integração.  
+**Ferramentas de Suporte** – O uso de algum agendador ou disparador para executar a automação condicionalmente para manutenção inteligente é comum nas estruturas que mais frequentemente integram.
+
+Essas não são tecnologias concorrentes, mas complementares - a linguagem instrui a lógica, a estrutura interage com o navegador e as ferramentas permitem a integração com o ambiente.
+
+---
+
+## Desafios da Automação na Web
+Aqui estão alguns desafios principais com a automação na web:  
+- **Elementos Web Dinâmicos** – Recentemente, JavaScript ou AJAX são frequentemente utilizados para atualizar o conteúdo dos sites, o que muda automaticamente os IDs de elementos ou estruturas e quebra scripts de automação.
+  
+- **Compatibilidade entre Navegadores** – Cada navegador tem uma maneira diferente de renderizar a mesma página que é quase insignificante, mas ainda um pouco diferente, portanto os scripts precisam ser testados em diferentes navegadores para garantir que funcionem consistentemente.
+
+- **Problemas de Sincronização** – Os erros "elemento não encontrado" podem aparecer se os elementos não forem carregados até mesmo uma fração de segundo antes do script, então um controle de espera ou tempo adequado deve ser utilizado.
+
+- **Sobrecarga de Manutenção** – Se um layout ou funcionalidade do site mudar, será necessário atualizar primeiro os scripts de teste antes que os testes possam ser executados.
+
+- **Barreiras de Autenticação e Segurança** – Alguns exemplos dos problemas que podem surgir na automação devido à introdução de novos recursos de segurança, como captchas, autenticação de múltiplos fatores, limites de taxa, etc.
+
+- **Escalabilidade e Desempenho** – O processo de automação em grande escala (por exemplo, executando testes paralelos) pode exigir muitos recursos e uma infraestrutura bem pensada.
+
+- **Manipulação de Elementos Não Padrão** – Assim como componentes de UI regulares, os complexos também podem ser difíceis de automatizar. Esses componentes incluem canvas, pop-ups, arrastar e soltar, etc.
+
+Esses desafios tornam a automação na web desafiadora às vezes, mas um design cuidadoso, estruturas robustas e manutenção contínua a tornam poderosa.
+
+---
+
+## Exemplo de Codificação em Automação na Web
+A seguir está o código de automação na web do Selenium escrito em Python para pesquisar voos em um site de viagens. Isso foi escrito apenas para fins educacionais. Este site de viagens não pode ser utilizado para uso real, pois os sites geralmente são protegidos por políticas de uso proibido de bots, que imediatamente entram em cena com um captcha ou um quebra-cabeça pedindo para provar que um humano está utilizando o site. A automação na web não pode passar por esse obstáculo, então o script de automação não pode ser utilizado sem supervisão humana.
+
+```python
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.chrome.options import Options
+from datetime import datetime
+import time
+
+# Configuração
+ORIGIN = "Nova York"  # Ou código do aeroporto como "JFK"
+DESTINATION = "Los Angeles"  # Ou "LAX"
+DEPARTURE_DATE = "15/10/2025"  # Formato: DD/MM/YYYY (ajustar conforme o site)
+
+def setup_driver():
+    """Configura o driver do Chrome em modo headless."""
+    options = Options()
+    options.add_argument("--headless")  # Executar sem UI
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
+    driver = webdriver.Chrome(options=options)
+    return driver
+
+def search_flights(driver):
+    """Executa a busca de voos."""
+    wait = WebDriverWait(driver, 10)
+    # Passo 1: Navegar para o Skyscanner
+    driver.get("https://www.skyscanner.com/")
+    time.sleep(2)  # Permitir o carregamento da página
+    # Passo 2: Selecionar viagem de ida (clicar se necessário; o Skyscanner padrão é ida e volta, então alternar)
+    try:
+        one_way_button = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="trip-type-selector-one-way"]')))
+        one_way_button.click()
+        time.sleep(1)
+    except:
+        print("Botão de ida não encontrado; assumindo padrão.")
+    # Passo 3: Inserir origem
+    origin_input = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="origin-input"] input')))
+    origin_input.clear()
+    origin_input.send_keys(ORIGIN)
+    time.sleep(1)
+    # Clicar na sugestão se aparecer (por exemplo, JFK)
+    try:
+        origin_suggestion = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="suggestion-card"]')))
+        origin_suggestion.click()
+        time.sleep(1)
+    except:
+        print("Nenhuma sugestão de origem; prosseguindo.")
+    # Passo 4: Inserir destino
+    dest_input = driver.find_element(By.CSS_SELECTOR, '[data-testid="destination-input"] input')
+    dest_input.clear()
+    dest_input.send_keys(DESTINATION)
+    time.sleep(1)
+    # Clicar na sugestão (por exemplo, LAX)
+    try:
+        dest_suggestion = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="suggestion-card"]')))
+        dest_suggestion.click()
+        time.sleep(1)
+    except:
+        print("Nenhuma sugestão de destino; prosseguindo.")
+    # Passo 5: Inserir data de partida
+    date_input = driver.find_element(By.CSS_SELECTOR, '[data-testid="date-picker"] input')
+    date_input.clear()
+    date_input.send_keys(DEPARTURE_DATE)
+    time.sleep(1)
+    # Selecionar a data do calendário se aparecer
+    try:
+        date_picker = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="date-picker-month"]')))
+        # Encontrar e clicar na data específica (ajustar XPath para o dia)
+        specific_date = driver.find_element(By.XPATH, f"//td[@data-testid='day-15']")  # Ajustar para mês/ano
+        specific_date.click()
+        time.sleep(1)
+    except:
+        print("Entrada de data direta; o calendário pode não ter sido acionado.")
+    # Passo 6: Clicar no botão de pesquisa
+    search_button = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="search-button"]')))
+    search_button.click()
+    time.sleep(5)  # Permitir que os resultados sejam carregados
+
+def extract_lowest_price(driver):
+    """Extrai preços de voos e encontra o mais baixo."""
+    wait = WebDriverWait(driver, 10)
+    flights = []
+    try:
+        # Esperar que os resultados carreguem
+        wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="flight-result"]')))
+        # Extrair todos os cartões de voos
+        flight_cards = driver.find_elements(By.CSS_SELECTOR, '[data-testid="flight-result"]')
+        for card in flight_cards[:10]:  # Limitar aos 10 principais por pergunta
+            try:
+                price_elem = card.find_element(By.CSS_SELECTOR, '[data-testid="price"]')
+                price_text = price_elem.text.strip().replace('$', '').replace(',', '')
+                if price_text.isdigit():
+                    price = int(price_text)
+                    airline = card.find_element(By.CSS_SELECTOR, '[data-testid="airline"]').text
+                    flights.append({'airline': airline, 'price': price})
+            except:
+                continue
+        if flights:
+            lowest = min(flights, key=lambda x: x['price'])
+            print(f"Voo mais barato: {lowest['airline']} por ${lowest['price']}")
+            return lowest
+        else:
+            print("Nenhum preço extraído.")
+            return None
+    except Exception as e:
+        print(f"Erro ao extrair preços: {e}")
+        return None
+
+# Execução Principal
+if __name__ == "__main__":
+    driver = setup_driver()
+    try:
+        search_flights(driver)
+        lowest_flight = extract_lowest_price(driver)
+        if lowest_flight:
+            print(f"Voo mais baixo encontrado: {lowest_flight}")
+        else:
+            print("Nenhum voo encontrado ou erro na extração.")
+    finally:
+        driver.quit()
+```
+
+---
+
+## Testando a Automação na Web
+Testar o código de automação na web é vital se você deseja garantir que ele funcione de maneira consistente e seja capaz de lidar com as situações que podem surgir no mundo real. Parte dos testes de automação na web pode consistir no uso de asserções para verificar se os elementos esperados apareceram, se os dados são precisos e se as etapas de navegação foram concluídas com sucesso.
+
+Além disso, uma condição de espera (como WebDriverWait) pode ser utilizada para lidar com carregamentos dinâmicos de página em vez de usar atrasos fixos, que também é um método muito eficaz. Tente suas ações automatizadas em vários navegadores e dispositivos para verificar se o desempenho é o mesmo.
+
+---
+
+## Integrando a Automação na Web com o Agente de IA
+Um script para automação na web é excelente para lidar com tarefas repetitivas e previsíveis, como clicar em botões, preencher formulários, navegar por páginas ou extrair dados. Em contrapartida, um agente de IA é capaz de raciocínio lógico, planejamento, aprendizado e tomada de decisões com base nos dados disponíveis. 
+
+Quando você combina essas duas funcionalidades, obtém um sistema inteligente onde a IA está no comando das operações e a automação executa as tarefas.
+
+### Componentes Típicos do Sistema de Agente de IA
+- **Motor de Decisão de IA** - Processa objetivos, regras ou comandos de usuários e decide a sequência de ações. Pode usar modelos de ML, NLP ou sistemas baseados em regras.
+- **Camada de Automação na Web** - Executa ações de baixo nível em páginas da web através de ferramentas como Selenium, Playwright ou Puppeteer. Lida com cliques, entradas, rolagem e navegação.
+- **Módulo de Percepção / Extração de Dados** - Observa o ambiente da web e extrai informações relevantes (preços, opções de voo, dados de estoque). Retorna essas informações ao agente de IA.
+- **Módulo de Feedback / Aprendizado** - Avalia os resultados das ações automatizadas (por exemplo, a IA escolheu o menor preço de voo?) e atualiza os modelos de tomada de decisão para melhorias futuras.
+- **Agendador / Controlador** - Coordena o fluxo: aciona a automação na web quando necessário, lida com tentativas, registra o progresso e garante a sequência apropriada das tarefas.
+
+---
+
+### Principais comentários (0)
+
+---
+
+### Para ações adicionais, você pode considerar bloquear esta pessoa e/ou denunciar abuso.
+
+**Srav Nayani**
+> Sou um estudante de ciência da computação altamente motivado com uma profunda paixão por programação, técnicas avançadas de codificação, desenvolvimento de aplicativos móveis e Inteligência Artificial.
+
+**Juntou-se**
+Set 27, 2025 
+
+> Mais de Srav Nayani
+> - Agente de IA Bloco de Construção: Automação de Aplicativos Nativos
+
+---
+
+### Contribuições dos patrocinadores
+
+**💎 Patrocinadores Diamante**
+Agradecemos aos nossos patrocinadores Diamante por apoiar a Comunidade DEV.
+
+- Google AI é o parceiro oficial de Modelo e Plataforma de IA da DEV
+- Neon é o parceiro oficial de banco de dados da DEV
+- Algolia é o parceiro oficial de pesquisa da DEV
+
+Comunidade DEV — Um espaço para discutir e acompanhar o desenvolvimento de software e gerenciar sua carreira em software.
+
+---
+
+### Para o domínio público 
+**Construído no Forem — o software de código aberto que impulsiona a DEV e outras comunidades inclusivas.**
+**Feito com amor e Ruby on Rails. Comunidade DEV © 2016 - 2025.**
+
+> Somos um lugar onde os codificadores compartilham, ficam atualizados e crescem em suas carreiras.
+> - Faça login
+> - Crie uma conta
+# Bloco de Construção do Agente de IA: Automação na Web - Comunidade DEV 
+
+## Alimentação Forem
+**Siga novos Subforems para melhorar seu feed**
+### Comunidade DEV
+Um espaço para discutir e acompanhar o desenvolvimento de software e gerenciar sua carreira em software.
+
+### Comunidade dos Jogadores
+Uma comunidade inclusiva para entusiastas de jogos.
+
+### Futuro
+Notícias e discussões sobre ciência e tecnologia, como IA, VR, criptomoedas, computação quântica e muito mais.
+
+### Comunidade Musical
+Desde composição e performances até equipamentos, opiniões quentes sobre música e tudo mais entre eles.
+
+### Comunidade Aberta
+Um espaço de discussão geral para a comunidade Forem. Se não tem um lugar em outro lugar, pertence a aqui.
+
+### Vibe Coding Forem
+Discutindo desenvolvimento de software de IA e mostrando o que estamos construindo.
+
+### Cinema e TV Popcorn
+Entusiasmo por filmes e TV, críticas e tudo mais.
+
+### Comunidade DUMB DEV
+Memes e shitposting sobre desenvolvimento de software.
+
+### Comunidade Design
+Design na web, design gráfico e tudo mais entre eles.
+
+### Golfe Forem
+Uma comunidade de golfistas e entusiastas do golfe.
+
+### Segurança Forem
+Seu centro para tudo relacionado à segurança. Desde hacking ético e CTFs até GRC e desenvolvimento de carreira, para iniciantes e profissionais.
+
+### Scale Forem
+Para engenheiros que constroem software em grande escala. Discutimos arquitetura, nativo da nuvem e SRE - as lições difíceis que você não pode apenas buscar no Google.
+
+### Forem Core
+Discutindo o projeto de software livre core forem - recursos, bugs, desempenho, auto-hospedagem.
+
+### Parentalidade
+Um lugar para pais compartilharem as alegrias, desafios e sabedoria que vêm de criar filhos. Estamos aqui por eles e uns pelos outros.
+
+### Crypto Forem
+Uma comunidade colaborativa para tudo sobre Crypto - de Bitcoin ao desenvolvimento de protocolos e DeFi a NFTs e análise de mercado.
+
+### Maker Forem
+Uma comunidade para makers, hobbyistas e profissionais discutirem Arduino, Raspberry Pi, impressão 3D e muito mais.
+
+---
+
+## O que é Inteligência Artificial
+Inteligência Artificial (IA) refere-se à capacidade de um sistema de computador de realizar tarefas que normalmente requerem inteligência humana. Essas tarefas incluem aprendizado, raciocínio, resolução de problemas e compreensão de linguagem.
+
+Os componentes principais da IA são dados, algoritmos e modelos. Os dados fornecem os exemplos ou informações dos quais a IA aprende. Os algoritmos são os métodos passo a passo que processam esses dados para encontrar padrões ou tomar decisões. O modelo é o resultado dos algoritmos treinados. Ele utiliza o que aprendeu com os dados para prever ou agir sobre novas entradas. Esses componentes trabalham juntos para que os sistemas de IA possam melhorar continuamente seu desempenho e tomar decisões inteligentes em situações do mundo real.
+
+---
+
+## O que é um Agente de IA
+Um agente de IA é um sistema que pode perceber seu ambiente, tomar decisões e agir para alcançar objetivos específicos, muitas vezes sem ajuda humana contínua. Os componentes principais de um agente de IA incluem o módulo de percepção, o módulo de tomada de decisão e o módulo de ação.
+
+O módulo de percepção coleta informações do ambiente usando sensores ou entradas de dados e dá sentido a elas. O módulo de tomada de decisão usa algoritmos ou modelos para selecionar a melhor ação com base em objetivos, regras ou experiências passadas. Finalmente, o módulo de ação executa essas decisões, e o agente repete continuamente esse ciclo para aprender e melhorar ao longo do tempo.
+
+---
+
+## O que é Automação na Web
+A automação na web utiliza software ou scripts para realizar automaticamente tarefas em sites. Isso inclui preencher formulários, clicar em botões, extrair dados ou testar aplicativos da web sem a necessidade de esforço manual.
+
+Os componentes principais da automação na web são o driver da web ou ferramenta de automação, como Selenium, os scripts ou código de teste, e a interface do navegador. Os scripts instruem a ferramenta de automação sobre quais ações tomar. A ferramenta de automação, então, controla o navegador para executar essas ações, enquanto a interface do navegador mostra e responde como um usuário humano faria. 
+
+Esses componentes permitem que os desenvolvedores testem, monitorem ou interajam com sites de forma eficaz e confiável.
+
+---
+
+## Automação na Web vs API
+A integração da API (Interface de Programação de Aplicativos) permite que um agente de IA interaja diretamente com o backend de um sistema externo por meio de solicitações estruturadas. A integração da API é rápida, eficiente e confiável. No entanto, uma API deve existir para todas as integrações de sistemas externos. Além disso, o acesso à API deve ser concedido para o Agente de IA.
+
+A automação na web depende da funcionalidade do usuário baseada em UI, então configurar a interface da API não é necessário. No entanto, há algumas desvantagens na automação na web, como ocasional falta de confiabilidade, lentidão e sites desativando a automação, etc.
+
+---
+
+## Automação na Web vs Automação de Aplicativo Nativo
+A automação na web e a automação de aplicativo nativo envolvem o uso de software para testar ou interagir automaticamente com aplicativos, mas visam plataformas diferentes e usam ferramentas diferentes.
+
+A automação na web se concentra em automatizar ações em navegadores da web, como Chrome ou Edge. Usa ferramentas como Selenium ou Playwright. Esse método interage com elementos da web, incluindo HTML, CSS e JavaScript, através de um driver da web. Funciona em vários navegadores e sistemas operacionais.
+
+A automação de aplicativo nativo, em contraste, visa aplicativos móveis ou de desktop projetados especificamente para plataformas como Android, iOS ou Windows. Utiliza ferramentas como Appium, Espresso ou XCUITest, que se comunicam diretamente com os componentes de UI nativos do aplicativo, em vez de passar por um navegador.
+
+A automação na web depende do DOM (Modelo de Objeto do Documento) do Navegador da Web, enquanto a automação de aplicativos nativos depende dos elementos de UI definidos pelo sistema operacional. 
+
+Em resumo, a automação na web testa sites, enquanto a automação de aplicativos nativos testa aplicativos autônomos. Ambos garantem que o software funcione corretamente em seus respectivos ambientes.
+
+---
+
+## Como a Automação na Web pode ser um bloco de construção para Agentes de IA
+A automação na web pode ser um dos recursos mais poderosos dos sistemas de IA, pois basicamente permite que eles realizem ações na web e interajam com ela de maneira similar a um usuário humano.
+
+Por meio da automação na web, um agente de IA pode simplesmente navegar pelos sites, coletar dados, preencher os formulários ou iniciar um determinado processo - assim dando-lhe a capacidade de acessar informações atualizadas e executar tarefas online sem intervenção humana.
+
+A camada de automação é a que realmente realiza os cliques, digitações ou extrações, enquanto a camada de IA fornece a inteligência - decidindo o que fazer, por que, quando, com base em objetivos ou padrões aprendidos.
+
+Como exemplo, um agente de IA pode empregar compreensão de linguagem natural para ter uma noção de um pedido (“reservar um voo para Austin”) e depois, por meio da automação na web, acessar os respectivos sites de viagem, comparar os preços e realizar a reserva.
+
+No final, a combinação da tomada de decisão impulsionada por IA e da execução de automação na web dá aos agentes o poder de se moverem sem problemas entre pensamento e ação, implementando as percepções inteligentes no mundo.
+
+---
+
+## Escolhas Tecnológicas para Automação na Web
+As opções tecnológicas para automação na web dependem principalmente das tarefas a serem executadas, das plataformas a serem alvo e do grau de inteligência ou escalabilidade desejada.
+
+As principais classes de tecnologias são as linguagens de programação, ferramentas de suporte e estruturas de automação.
+
+**Estruturas de Automação** – Ferramentas desse tipo, como Selenium, Playwright, Cypress e Puppeteer, são as mais citadas.  
+O Selenium é compatível com diferentes navegadores e várias linguagens (Java, Python, C#) também.  
+Playwright e Puppeteer são alternativas mais recentes e um pouco mais rápidas, onde o teste paralelo e a navegação headless são automaticamente suportados.  
+Cypress é a melhor escolha para desenvolvedores front-end que utilizam estruturas modernas de JavaScript.
+
+**Linguagens de Programação** – As escolhas habituais são Python, Java, JavaScript e C#, e a escolha depende da proficiência da equipe de desenvolvimento e dos requisitos de integração.  
+**Ferramentas de Suporte** – O uso de algum agendador ou disparador para executar a automação condicionalmente para manutenção inteligente é comum nas estruturas que mais frequentemente integram.
+
+Essas não são tecnologias concorrentes, mas complementares - a linguagem instrui a lógica, a estrutura interage com o navegador e as ferramentas permitem a integração com o ambiente.
+
+---
+
+## Desafios da Automação na Web
+Aqui estão alguns desafios principais com a automação na web:  
+- **Elementos Web Dinâmicos** – Recentemente, JavaScript ou AJAX são frequentemente utilizados para atualizar o conteúdo dos sites, o que muda automaticamente os IDs de elementos ou estruturas e quebra scripts de automação.
+  
+- **Compatibilidade entre Navegadores** – Cada navegador tem uma maneira diferente de renderizar a mesma página que é quase insignificante, mas ainda um pouco diferente, portanto os scripts precisam ser testados em diferentes navegadores para garantir que funcionem consistentemente.
+
+- **Problemas de Sincronização** – Os erros "elemento não encontrado" podem aparecer se os elementos não forem carregados até mesmo uma fração de segundo antes do script, então um controle de espera ou tempo adequado deve ser utilizado.
+
+- **Sobrecarga de Manutenção** – Se um layout ou funcionalidade do site mudar, será necessário atualizar primeiro os scripts de teste antes que os testes possam ser executados.
+
+- **Barreiras de Autenticação e Segurança** – Alguns exemplos dos problemas que podem surgir na automação devido à introdução de novos recursos de segurança, como captchas, autenticação de múltiplos fatores, limites de taxa, etc.
+
+- **Escalabilidade e Desempenho** – O processo de automação em grande escala (por exemplo, executando testes paralelos) pode exigir muitos recursos e uma infraestrutura bem pensada.
+
+- **Manipulação de Elementos Não Padrão** – Assim como componentes de UI regulares, os complexos também podem ser difíceis de automatizar. Esses componentes incluem canvas, pop-ups, arrastar e soltar, etc.
+
+Esses desafios tornam a automação na web desafiadora às vezes, mas um design cuidadoso, estruturas robustas e manutenção contínua a tornam poderosa.
+
+---
+
+## Exemplo de Codificação em Automação na Web
+A seguir está o código de automação na web do Selenium escrito em Python para pesquisar voos em um site de viagens. Isso foi escrito apenas para fins educacionais. Este site de viagens não pode ser utilizado para uso real, pois os sites geralmente são protegidos por políticas de uso proibido de bots, que imediatamente entram em cena com um captcha ou um quebra-cabeça pedindo para provar que um humano está utilizando o site. A automação na web não pode passar por esse obstáculo, então o script de automação não pode ser utilizado sem supervisão humana.
+
+```python
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.chrome.options import Options
+from datetime import datetime
+import time
+
+# Configuração
+ORIGIN = "Nova York"  # Ou código do aeroporto como "JFK"
+DESTINATION = "Los Angeles"  # Ou "LAX"
+DEPARTURE_DATE = "15/10/2025"  # Formato: DD/MM/YYYY (ajustar conforme o site)
+
+def setup_driver():
+    """Configura o driver do Chrome em modo headless."""
+    options = Options()
+    options.add_argument("--headless")  # Executar sem UI
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
+    driver = webdriver.Chrome(options=options)
+    return driver
+
+def search_flights(driver):
+    """Executa a busca de voos."""
+    wait = WebDriverWait(driver, 10)
+    # Passo 1: Navegar para o Skyscanner
+    driver.get("https://www.skyscanner.com/")
+    time.sleep(2)  # Permitir o carregamento da página
+    # Passo 2: Selecionar viagem de ida (clicar se necessário; o Skyscanner padrão é ida e volta, então alternar)
+    try:
+        one_way_button = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="trip-type-selector-one-way"]')))
+        one_way_button.click()
+        time.sleep(1)
+    except:
+        print("Botão de ida não encontrado; assumindo padrão.")
+    # Passo 3: Inserir origem
+    origin_input = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="origin-input"] input')))
+    origin_input.clear()
+    origin_input.send_keys(ORIGIN)
+    time.sleep(1)
+    # Clicar na sugestão se aparecer (por exemplo, JFK)
+    try:
+        origin_suggestion = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="suggestion-card"]')))
+        origin_suggestion.click()
+        time.sleep(1)
+    except:
+        print("Nenhuma sugestão de origem; prosseguindo.")
+    # Passo 4: Inserir destino
+    dest_input = driver.find_element(By.CSS_SELECTOR, '[data-testid="destination-input"] input')
+    dest_input.clear()
+    dest_input.send_keys(DESTINATION)
+    time.sleep(1)
+    # Clicar na sugestão (por exemplo, LAX)
+    try:
+        dest_suggestion = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="suggestion-card"]')))
+        dest_suggestion.click()
+        time.sleep(1)
+    except:
+        print("Nenhuma sugestão de destino; prosseguindo.")
+    # Passo 5: Inserir data de partida
+    date_input = driver.find_element(By.CSS_SELECTOR, '[data-testid="date-picker"] input')
+    date_input.clear()
+    date_input.send_keys(DEPARTURE_DATE)
+    time.sleep(1)
+    # Selecionar a data do calendário se aparecer
+    try:
+        date_picker = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="date-picker-month"]')))
+        # Encontrar e clicar na data específica (ajustar XPath para o dia)
+        specific_date = driver.find_element(By.XPATH, f"//td[@data-testid='day-15']")  # Ajustar para mês/ano
+        specific_date.click()
+        time.sleep(1)
+    except:
+        print("Entrada de data direta; o calendário pode não ter sido acionado.")
+    # Passo 6: Clicar no botão de pesquisa
+    search_button = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, '[data-testid="search-button"]')))
+    search_button.click()
+    time.sleep(5)  # Permitir que os resultados sejam carregados
+
+def extract_lowest_price(driver):
+    """Extrai preços de voos e encontra o mais baixo."""
+    wait = WebDriverWait(driver, 10)
+    flights = []
+    try:
+        # Esperar que os resultados carreguem
+        wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, '[data-testid="flight-result"]')))
+        # Extrair todos os cartões de voos
+        flight_cards = driver.find_elements(By.CSS_SELECTOR, '[data-testid="flight-result"]')
+        for card in flight_cards[:10]:  # Limitar aos 10 principais por pergunta
+            try:
+                price_elem = card.find_element(By.CSS_SELECTOR, '[data-testid="price"]')
+                price_text = price_elem.text.strip().replace('$', '').replace(',', '')
+                if price_text.isdigit():
+                    price = int(price_text)
+                    airline = card.find_element(By.CSS_SELECTOR, '[data-testid="airline"]').text
+                    flights.append({'airline': airline, 'price': price})
+            except:
+                continue
+        if flights:
+            lowest = min(flights, key=lambda x: x['price'])
+            print(f"Voo mais barato: {lowest['airline']} por ${lowest['price']}")
+            return lowest
+        else:
+            print("Nenhum preço extraído.")
+            return None
+    except Exception as e:
+        print(f"Erro ao extrair preços: {e}")
+        return None
+
+# Execução Principal
+if __name__ == "__main__":
+    driver = setup_driver()
+    try:
+        search_flights(driver)
+        lowest_flight = extract_lowest_price(driver)
+        if lowest_flight:
+            print(f"Voo mais baixo encontrado: {lowest_flight}")
+        else:
+            print("Nenhum voo encontrado ou erro na extração.")
+    finally:
+        driver.quit()
+```
+
+---
+
+## Testando a Automação na Web
+Testar o código de automação na web é vital se você deseja garantir que ele funcione de maneira consistente e seja capaz de lidar com as situações que podem surgir no mundo real. Parte dos testes de automação na web pode consistir no uso de asserções para verificar se os elementos esperados apareceram, se os dados são precisos e se as etapas de navegação foram concluídas com sucesso.
+
+Além disso, uma condição de espera (como WebDriverWait) pode ser utilizada para lidar com carregamentos dinâmicos de página em vez de usar atrasos fixos, que também é um método muito eficaz. Tente suas ações automatizadas em vários navegadores e dispositivos para verificar se o desempenho é o mesmo.
+
+---
+
+## Integrando a Automação na Web com o Agente de IA
+Um script para automação na web é excelente para lidar com tarefas repetitivas e previsíveis, como clicar em botões, preencher formulários, navegar por páginas ou extrair dados. Em contrapartida, um agente de IA é capaz de raciocínio lógico, planejamento, aprendizado e tomada de decisões com base nos dados disponíveis. 
+
+Quando você combina essas duas funcionalidades, obtém um sistema inteligente onde a IA está no comando das operações e a automação executa as tarefas.
+
+### Componentes Típicos do Sistema de Agente de IA
+- **Motor de Decisão de IA** - Processa objetivos, regras ou comandos de usuários e decide a sequência de ações. Pode usar modelos de ML, NLP ou sistemas baseados em regras.
+- **Camada de Automação na Web** - Executa ações de baixo nível em páginas da web através de ferramentas como Selenium, Playwright ou Puppeteer. Lida com cliques, entradas, rolagem e navegação.
+- **Módulo de Percepção / Extração de Dados** - Observa o ambiente da web e extrai informações relevantes (preços, opções de voo, dados de estoque). Retorna essas informações ao agente de IA.
+- **Módulo de Feedback / Aprendizado** - Avalia os resultados das ações automatizadas (por exemplo, a IA escolheu o menor preço de voo?) e atualiza os modelos de tomada de decisão para melhorias futuras.
+- **Agendador / Controlador** - Coordena o fluxo: aciona a automação na web quando necessário, lida com tentativas, registra o progresso e garante a sequência apropriada das tarefas.
+
+---
+
+### Principais comentários (0)
+
+---
+
+### Para ações adicionais, você pode considerar bloquear esta pessoa e/ou denunciar abuso.
+
+**Srav Nayani**
+> Sou um estudante de ciência da computação altamente motivado com uma profunda paixão por programação, técnicas avançadas de codificação, desenvolvimento de aplicativos móveis e Inteligência Artificial.
+
+**Juntou-se**
+Set 27, 2025 
+
+> Mais de Srav Nayani
+> - Agente de IA Bloco de Construção: Automação de Aplicativos Nativos
+
+---
+
+### Contribuições dos patrocinadores
+
+**💎 Patrocinadores Diamante**
+Agradecemos aos nossos patrocinadores Diamante por apoiar a Comunidade DEV.
+
+- Google AI é o parceiro oficial de Modelo e Plataforma de IA da DEV
+- Neon é o parceiro oficial de banco de dados da DEV
+- Algolia é o parceiro oficial de pesquisa da DEV
+
+Comunidade DEV — Um espaço para discutir e acompanhar o desenvolvimento de software e gerenciar sua carreira em software.
+
+---
+
+### Para o domínio público 
+**Construído no Forem — o software de código aberto que impulsiona a DEV e outras comunidades inclusivas.**
+**Feito com amor e Ruby on Rails. Comunidade DEV © 2016 - 2025.**
+
+> Somos um lugar onde os codificadores compartilham, ficam atualizados e crescem em suas carreiras.
+> - Faça login
+> - Crie uma conta
